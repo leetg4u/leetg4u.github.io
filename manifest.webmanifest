@@ -1,7 +1,7 @@
 {
-  "name": "Pickle Office — 비서실",
-  "short_name": "비서실",
-  "description": "피클 비서실 공개용 예시 화면",
+  "name": "웨이드 오피스",
+  "short_name": "Wade Office",
+  "description": "웨이드 오피스 공개용 예시 화면",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
