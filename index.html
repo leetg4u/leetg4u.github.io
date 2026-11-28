@@ -723,6 +723,13 @@
     ph.innerHTML = "비서실 일러스트를 불러오지 못했어요.<br>office/pickle-office-bg.png 파일을 함께 열어 주세요.";
     img.parentNode.insertBefore(ph, img.nextSibling);
   });
+
+  /* ---------- 홈 화면 설치 ---------- */
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register("sw.js").catch(function(){});
+    });
+  }
 })();
 </script>
 </body>
